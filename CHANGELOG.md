@@ -4,6 +4,20 @@ All notable changes to this project will be documented in this file.
 Each new release typically also includes the latest modulesync defaults.
 These should not affect the functionality of the module.
 
+## [v1.9.0](https://github.com/voxpupuli/puppet-openvox_bootstrap/tree/v1.9.0) (2026-12-09)
+
+[Full Changelog](https://github.com/voxpupuli/puppet-openvox_bootstrap/compare/v1.8.0...v1.9.0)
+
+**Implemented enhancements:**
+
+- Allow latest to upgrade openvox-agent [\#76](https://github.com/voxpupuli/puppet-openvox_bootstrap/issues/76)
+- Bump the gha bolt action to install openbolt 9 [\#83](https://github.com/voxpupuli/puppet-openvox_bootstrap/pull/83) ([jpartlow](https://github.com/jpartlow))
+
+**Merged pull requests:**
+
+- Bump 'latest' version used by install\_windows [\#84](https://github.com/voxpupuli/puppet-openvox_bootstrap/pull/84) ([davids-uta-edu](https://github.com/davids-uta-edu))
+- Upgrade openvox-agent when version=latest [\#82](https://github.com/voxpupuli/puppet-openvox_bootstrap/pull/82) ([jpartlow](https://github.com/jpartlow))
+
 ## [v1.8.0](https://github.com/voxpupuli/puppet-openvox_bootstrap/tree/v1.8.0) (2026-11-05)
 
 [Full Changelog](https://github.com/voxpupuli/puppet-openvox_bootstrap/compare/v1.7.0...v1.8.0)
